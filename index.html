@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI 助手对话界面示例</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body data-theme="dark">
+    <div id="app" class="app-shell">
+      <aside class="sidebar" data-component="sidebar"></aside>
+      <main class="chat" data-component="chat">
+        <header class="chat__header" data-component="header"></header>
+		<div class="chat__toolbar" data-component="toolbar"></div>
+        <section class="chat__messages" data-component="messages" aria-live="polite"></section>
+        <footer class="chat__input" data-component="input"></footer>
+      </main>
+    </div>
+    <script type="module" src="./js/app.js"></script>
+  </body>
+</html>
